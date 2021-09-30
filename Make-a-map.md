@@ -36,7 +36,10 @@ namespace TextGame
             return ConsoleColor.DarkGray;
         }
         public void playerOnTop(int x, int y, Game game){
-            
+            if(!game.makeMap){
+                game.playerX = (int)(new Random().NextDouble()*20);
+                game.playerY = (int)(new Random().NextDouble()*20);
+            }
         }
         public string placeTile(bool dev){
             if(dev) return getDevIcon();
@@ -50,7 +53,7 @@ namespace TextGame
     2. icon 'B'
     3. color dark gray
     4. placement key 'B'
-    5. dos nothing when walk on
+    5. puts the player on a random position when stept on
     6. returned the device when you are making a map and icon when you're playing the map
 4. How do I now use the tile in my map?
     1. open the file `getMaps.cs`
