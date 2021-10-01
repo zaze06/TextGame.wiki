@@ -16,7 +16,7 @@ So currently I'm working on a system to make you able to use customer tiles
     - example Tile
 ```CSharp
 using System
-namespace TextGame
+namespace TextGame.Tiles
 {
     public class TestTile : CustomTile
     {
